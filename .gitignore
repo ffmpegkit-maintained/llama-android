@@ -22,3 +22,6 @@ captures/
 # OS
 .DS_Store
 Thumbs.db
+
+# Copie generee par copyThirdPartyNotices : la source est THIRD-PARTY-NOTICES.txt a la racine
+library/src/main/assets/THIRD-PARTY-NOTICES.txt
